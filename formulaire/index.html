@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaires en HTML</title>
+
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form action="index.html" method="get">
+        <table>
+            <tr>
+                <td>
+                    <label for="nom">Nom de famille : </label>
+                </td>
+                <td>
+                    <input type="text" name="nom" id="nom" placeholder="Veuillez entrer votre nom de famille">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="prenoms">Prénom(s) : </label>
+                </td>
+                <td>
+                    <input type="text" name="prenoms" id="prenoms" placeholder="Veuillez entrer votre ou vos prénoms">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="age">Âge : </label>
+                </td>
+                <td>
+                    <input type="number" name="age" id="age" placeholder="Veuillez entrer votre age" min="0" step="1">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="date-de-naissance">Date de naissance : </label>
+                </td>
+                <td>
+                    <input type="date" name="date-de-naissance" id="date-de-naissance" placeholder="Veuillez entrer votre date de naissance">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="adresse-e-mail">Adresse email : </label>
+                </td>
+                <td>
+                    <input type="email" name="adresse-e-mail" id="adresse-e-mail" placeholder="Veuillez entrer votre adresse email">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="telephone">Numéro de téléphone : </label>
+                </td>
+                <td>
+                    <input type="tel" name="telephone" id="telephone" placeholder="Veuillez entrer votre numéero de téléphone">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="note">Note : </label>
+                </td>
+                <td>
+                    <input type="range" name="note" id="note" placeholder="Veuillez entrer votre notre">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="sexe">Sexe : </label>
+                </td>
+                <td>
+                    <label for="sexe-f">
+                        <input type="radio" name="sexe" id="sexe-f" value="F"> F
+                    </label>
+                    <label for="sexe-m">
+                        <input type="radio" name="sexe" id="sexe-m" value="M"> M
+                    </label>
+                    <label for="sexe-a">
+                        <input type="radio" name="sexe" id="sexe-a" value="A"> A
+                    </label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="plats">Plats préférés : </label>
+                </td>
+                <td>    
+                    <input type="checkbox" name="plats" id="plats" value="Attasi">Attasi
+                    <input type="checkbox" name="plats" id="plats" value="Abobo">Abobo
+                    <input type="checkbox" name="plats" id="plats" value="Djongoli">Djongoli
+                    <input type="checkbox" name="plats" id="plats" value="Come">Come
+                    <input type="checkbox" name="plats" id="plats" value="Garba">Garba
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="commentaire">Commentaire : </label>
+                </td>
+                <td>    
+                    <textarea name="commentaire" id="commentaire"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="mot-de-passe">Mot de passe : </label>
+                </td>
+                <td>    
+                    <input type="password" name="mot-de-passe" id="mot-de-passe" placeholder="Veuillez entrer votre mot de passe">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="fichier">Fichier : </label>
+                </td>
+                <td>    
+                    <input type="file" name="fichier" id="fichier">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="sexe-select">Sexe : </label>
+                </td>
+                <td>    
+                    <select multiple name="sexe-select" id="sexe-select">
+                        <option value="F">Féminin</option>
+                        <option value="M">Masculin</option>
+                        <option value="A">Autre</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="reset" name="Réinitialiser" value="Réinitialiser">
+                </td>
+                <td>
+                    <input type="submit" name="Soumettre" value="Soumettre">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+
+</html>
